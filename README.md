@@ -1,7 +1,7 @@
 # One-button-based-5-20V-USB-C-PD-Voltage-Selector
 USB-C PD Selects the Voltage from 5V to 20V at the Press of a Button with CH224K + CH32V003 RISC-V
 
-**See the full Hackster article **
+****See the full Hackster article****
 
 In the past, I have worked on Power Delivering (PD) ICs. They are perfect for getting instant voltage from a GaN charger. I made a simple, standalone board that lets me select different PD voltages by charging the register settings. But why not keep it more usable with a single-button setup and a 10-cent microcontroller? No OLED displays, no rotary encoders, no over-engineering, just a simple toggle button with a few LEDs. That is exactly what I built in this project using the CH224K USB PD sink controller and the CH32V003F4P6, both made on WCH hardware.
 
