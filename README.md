@@ -5,7 +5,7 @@ In the past, I have worked on Power Delivering (PD) ICs. They are perfect for ge
 
 <img width="1028" height="768" alt="Image" src="https://github.com/user-attachments/assets/558d172c-adc6-44ef-9fcc-b79432cccd83" />
 
-The idea is straightforward. You plug in a USB-C PD charger, press the button to cycle through 5V, 9V, 12V, 15V, and 20V, and the corresponding LED lights up to tell you which voltage is currently active. I have designed the circuit in EasyEDA and manufactured the PCB with JLCPCB to realize this idea. In this session, I will share the code and hardware files so you can easily build your own. Let’s get started.
+The idea is straightforward. You plug in a USB-C PD charger, press the button to cycle through 5V, 9V, 12V, 15V, and 20V, and the corresponding LED lights up to tell you which voltage is currently active. I have designed the circuit in EasyEDA and manufactured the PCB with [JLCPCB](https://jlcpcb.com/?from=audrey3) to realize this idea. In this session, I will share the code and hardware files so you can easily build your own. Let’s get started.
 
 **What Is USB Power Delivery?**
 
@@ -47,7 +47,7 @@ Push Button Switch
 
 Screw Terminal Block
 
-Custom PCB from JLCPCB
+Custom PCB from [JLCPCB](https://jlcpcb.com/?from=audrey3)
 
 **Circuit Diagram**
 
